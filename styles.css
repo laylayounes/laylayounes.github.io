@@ -44,9 +44,42 @@ li {
 	padding:5px;
 }
 
-/* Small screens: stack divs vertically */
-@media (max-width: 768px) {
-    .main-container {
-        flex-direction: column;
+@media screen and (max-width: 768px) {
+
+
+	.sub-div.second {
+    	margin-top: -20px !important;
     }
+
+    .main-container {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100%;
+    }
+
+    .main-container .sub-div {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    ul {
+    	margin-top: 0px !important;
+        margin-bottom: 0px !important;
+        padding: 0!important;
+    }
+
+
+    .main-container .img-container img {
+        width: 100%;
+        height: auto;
+    }
+    h1 {
+		font-family: "Cardo", serif;
+		font-weight: 400;
+		font-size: 50px;
+		/*text-transform: uppercase;*/
+	}
+
 }
