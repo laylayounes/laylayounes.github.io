@@ -1,0 +1,52 @@
+body {
+	margin: 10%;
+
+}
+
+h1 {
+	font-family: "Cardo", serif;
+	font-weight: 400;
+	font-size: 60px;
+	/*text-transform: uppercase;*/
+}
+
+h2 {
+	font-family: "Cardo", serif;
+	font-weight: 400;
+	font-size: 30px;
+	/*text-transform: uppercase;*/
+}
+
+img {
+	/*width:50%;*/
+}
+
+.main-container {
+	display: flex;
+	flex-direction: row;
+    gap: 20px;
+}
+
+.sub-div {
+	flex: 1;
+}
+
+p, ul li {
+	font-family: "Cardo", serif;
+	font-weight: 400;
+}
+
+ul {
+	list-style-type: none;
+}
+
+li {
+	padding:5px;
+}
+
+/* Small screens: stack divs vertically */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+}
