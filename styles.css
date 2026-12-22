@@ -48,6 +48,14 @@ li {
 	padding:5px;
 }
 
+a { 
+	color: #625780;
+}
+
+a:hover {
+	color: #6486A5;
+}
+
 @media screen and (max-width: 768px) {
 
 
